@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FlowerBank Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand"><span class="logo"></span>FlowerBank</div>
+
+    <nav class="menu">
+      <a class="active" href="#"><span>⌂</span>Dashboard</a>
+      <a href="#"><span>▣</span>Transação</a>
+      <a href="#"><span>▣</span>Pagamento</a>
+      <a href="#"><span>▭</span>Cartão</a>
+      <a href="#"><span>▥</span>Perfil</a>
+      <a href="#"><span>⚙</span>Configurações</a>
+    </nav>
+
+    <a class="logout" href="#"><span>↪</span>Sair da conta</a>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <h1>Dashboard</h1>
+      <div class="icons"><span>♧</span><span class="avatar"></span></div>
+    </header>
+
+    <section class="content-grid">
+      <div class="left-content">
+        <section class="stats">
+          <div class="stat"><span class="stat-icon">$</span><strong>R$ 8.000,00</strong><p>Balança</p></div>
+          <div class="stat"><span class="stat-icon">💰</span><strong>R$ 100,00</strong><p>Renda</p></div>
+          <div class="stat"><span class="stat-icon">💼</span><strong>R$ 1.800,00</strong><p>Poupança</p></div>
+          <div class="stat"><span class="stat-icon">💰</span><strong>R$ 250,00</strong><p>Despesas</p></div>
+        </section>
+
+        <section class="finance-card">
+          <div class="section-head">
+            <h2>Finanças</h2>
+            <div class="legend"><span class="blue"></span>Renda <span class="red"></span>Despesas</div>
+          </div>
+          <div class="chart-wrap">
+            <div class="y-axis"><span>R$1000</span><span>R$800</span><span>R$600</span><span>R$400</span><span>R$200</span><span>R$0</span></div>
+            <div class="chart">
+              <div class="tooltip"><b>Segunda, 04 de Abril de 2026</b><br><span>● Renda</span><span>● Despesas</span><br><strong>R$ 700,00</strong><strong>R$ 70,00</strong></div>
+              <svg viewBox="0 0 620 260" preserveAspectRatio="none">
+                <line x1="0" y1="38" x2="620" y2="38"/><line x1="0" y1="82" x2="620" y2="82"/><line x1="0" y1="126" x2="620" y2="126"/><line x1="0" y1="170" x2="620" y2="170"/><line x1="0" y1="214" x2="620" y2="214"/>
+                <path class="path-blue" d="M0 220 C45 155,80 200,120 195 C170 188,168 210,210 185 C260 150,260 100,320 130 C370 160,378 115,430 150 C485 188,510 120,555 105 C585 96,594 45,620 18"/>
+                <path class="path-red" d="M0 72 C45 130,82 125,120 92 C165 52,184 80,220 120 C260 168,292 160,322 135 C365 105,382 130,420 146 C460 166,495 222,540 198 C575 178,592 150,620 138"/>
+              </svg>
+              <div class="dates"><span>3 Abr</span><span>4 Abr</span><span>5 Abr</span><span>6 Abr</span><span>7 Abr</span><span>8 Abr</span></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="history">
+          <h2>Histórico de Transações</h2>
+          <table>
+            <thead><tr><th>Nome</th><th></th><th>Categoria</th><th>Data</th><th>Quantia</th></tr></thead>
+            <tbody>
+              <tr><td><span class="dot"></span>Usuário Salvo</td><td><span class="coin">💰</span></td><td>Comida</td><td>30 de Março de 2026</td><td><b>R$ 40,00</b></td></tr>
+              <tr><td><span class="dot"></span>Usuário Salvo</td><td><span class="coin">💰</span></td><td>Shopping</td><td>27 de Março de 2026</td><td><b>R$ 200,00</b></td></tr>
+              <tr><td><span class="dot"></span>Usuário Salvo</td><td><span class="coin">💰</span></td><td>Outros</td><td>24 de Março de 2026</td><td><b>R$ 800,00</b></td></tr>
+            </tbody>
+          </table>
+        </section>
+      </div>
+
+      <aside class="right-panel">
+        <section class="card-section">
+          <div class="side-head"><h2>Meu Cartão</h2><button>Adicionar Cartão</button></div>
+          <div class="credit-card">
+            <div class="card-icon">$</div>
+            <div class="card-number">5995&nbsp;&nbsp;7474&nbsp;&nbsp;1103&nbsp;&nbsp;7513&nbsp;&nbsp;0014</div>
+            <div class="card-bars"><span></span><span></span><span></span><span></span></div>
+            <div class="expire">12/34</div>
+          </div>
+        </section>
+
+        <section class="quick">
+          <h2>Transação Rápida</h2>
+          <div class="users">
+            <div><span></span><p>Usuário<br>Salvo</p></div><div><span></span><p>Usuário<br>Salvo</p></div><div><span></span><p>Usuário<br>Salvo</p></div><div><span></span><p>Usuário<br>Salvo</p></div><b>›</b>
+          </div>
+          <div class="send"><input placeholder="R$ Valor"><button>Enviar</button></div>
+        </section>
+
+        <section class="goals">
+          <div class="side-head"><h2>Minhas Metas</h2><button>Adicionar Metas</button></div>
+          <div class="goal"><span class="tv">▭</span><div><b>Nova Televisão</b><div><i style="width:50%"></i></div></div><em>50%</em></div>
+          <div class="goal muted"><span class="tv">▭</span><div><b>Novo Computador</b><div><i style="width:60%"></i></div></div><em>60%</em></div>
+        </section>
+      </aside>
+    </section>
+  </main>
+</body>
+</html>
